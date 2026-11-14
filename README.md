@@ -343,6 +343,4 @@ provider and agent suites exercise the live APIs.
 - **Adding a provider** means implementing one `complete()` generator that emits
   `StreamEvent`s; nothing else in the system changes.
 
-## Commit history
 
-The `main` branch is an educational demonstration. Its 26 commits use synthetic author and committer timestamps. Each timestamp was set for that commit with `GIT_AUTHOR_DATE` and `GIT_COMMITTER_DATE` in Asia/Kolkata (`+05:30`), on a distinct moment from 18 August 2026 through 26 September 2026. Those dates do not record when the code was written. The commits split the existing project into incremental slices. This demonstration did not rewrite any earlier commits.
