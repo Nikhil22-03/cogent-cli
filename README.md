@@ -206,8 +206,8 @@ test/                     # provider, tool, and agent-loop suites
 Requires **Node 22+** and at least one provider key.
 
 ```bash
-git clone https://github.com/satyambitm/cogent.git
-cd cogent
+git clone https://github.com/Nikhil22-03/cogent-cli.git
+cd cogent-cli
 npm install
 cp .env.example .env       # add your key(s)
 ```
